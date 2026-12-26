@@ -1,0 +1,12 @@
+id,name,type_1,type_2,height_m,weight_kg,hp,attack,defense
+1,Bulbasaur,Grass,Poison,0.7,6.9,45,49,49
+4,Charmander,Fire,,0.6,8.5,39,52,43
+7,Squirtle,Water,,0.5,9.0,44,48,65
+25,Pikachu,Electric,,0.4,6.0,35,55,40
+39,Jigglypuff,Normal,Fairy,0.5,5.5,115,45,20
+52,Meowth,Normal,,0.4,4.2,40,45,35
+54,Psyduck,Water,,0.8,19.6,50,52,48
+94,Gengar,Ghost,Poison,1.5,40.5,60,65,60
+133,Eevee,Normal,,0.3,6.5,55,55,50
+143,Snorlax,Normal,,2.1,460.0,160,110,65
+150,Mewtwo,Psychic,,2.0,122.0,106,110,90
